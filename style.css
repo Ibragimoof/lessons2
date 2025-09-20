@@ -1,0 +1,31 @@
+.title{
+    background-color: #311313;
+    text-align: center;
+    margin: auto;
+    color: white;
+    font-size: 86PX;
+    text-transform: capitalize;
+    width: 40%;
+}
+.box{
+   background-color: black;
+   width: 1000px;
+   margin: auto;
+   border: 10px solid red;
+   margin-top: 40px;
+    
+}
+p{
+    background-color: #1FE8B7;
+    text-align: center;
+    font-size: 24px;
+width: 896px;
+margin: auto;
+margin-bottom: 20px;
+margin-top: 20px;
+padding: 54px 25px 40px 25px;
+}
+body{
+    background-color: #2A5D5A;
+
+}
